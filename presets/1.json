@@ -1,0 +1,25 @@
+{
+  "name": "1",
+  "timestamp": "2026-01-29T01:14:36.548Z",
+  "favorite": false,
+  "values": {
+    "baseGap": 20,
+    "gapRatios": {
+      "S-E": 1,
+      "E-A": 0.6,
+      "A-W": 0.25,
+      "W-E": 1,
+      "E-E": 1,
+      "E-D": 1,
+      "D-D": 1.3,
+      "D-X": 0.5
+    },
+    "aWidthRatio": 100,
+    "dxScale": 100,
+    "dxOrigin": "bottomLeft",
+    "colors": {
+      "seaweed": "#1A1A1A",
+      "dx": "#525252"
+    }
+  }
+}
